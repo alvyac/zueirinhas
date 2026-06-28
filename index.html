@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orgulho e Respeito</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">🌈 Orgulho e Respeito</div>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contato</a>
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <div class="card">
+
+        <div class="left">
+            <img src="imagens/casal.jpg" alt="Casal">
+        </div>
+
+        <div class="right">
+
+            <h1>O amor merece <span>respeito.</span></h1>
+
+            <p>
+                Toda pessoa merece viver com dignidade,
+                respeito e liberdade para ser quem é.
+            </p>
+
+            <button onclick="apoiar()">
+                ❤️ Apoie essa causa
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MÚSICA -->
+<audio id="musica" loop>
+    <source src="imagens/musica.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-btn" onclick="toggleMusica()">
+    🎵 Tocar música
+</button>
+
+<script>
+let tocando = false;
+
+function toggleMusica() {
+    const audio = document.getElementById("musica");
+    const botao = document.querySelector(".music-btn");
+
+    if (!tocando) {
+        audio.play();
+        botao.innerHTML = "⏸ Pausar música";
+        tocando = true;
+    } else {
+        audio.pause();
+        botao.innerHTML = "🎵 Tocar música";
+        tocando = false;
+    }
+}
+
+function apoiar() {
+    alert("❤️ Obrigado por apoiar nosso amigo Davi!\nO amor é respeito e liberdade e devemos apoia-lo com seu namorado negão. Parabéns Davi!");
+}
+</script>
+
+</body>
+
+</html>
